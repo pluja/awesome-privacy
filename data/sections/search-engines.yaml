@@ -55,6 +55,13 @@ recommend:
       license: AGPL-3.0
       tags:
         - self-host
+      name: GronnFalk
+      url: https://liamprosser77.github.io/docs/
+      repo: https://github.com/LiamProsser77/gronnfalk
+      description: Norwegian privacy metasearch engine that is super easy to host.
+      license: Apache-2.0
+      tags:
+        - self-host
       added: 2022-07-11
     - name: YaCy
       url: https://yacy.net/
