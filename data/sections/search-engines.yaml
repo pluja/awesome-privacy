@@ -55,6 +55,7 @@ recommend:
       license: AGPL-3.0
       tags:
         - self-host
+      added: 2022-07-11
       name: GronnFalk
       url: https://liamprosser77.github.io/docs/
       repo: https://github.com/LiamProsser77/gronnfalk
@@ -62,7 +63,7 @@ recommend:
       license: Apache-2.0
       tags:
         - self-host
-      added: 2022-07-11
+      added: 2026-11-28
     - name: YaCy
       url: https://yacy.net/
       repo: https://github.com/yacy/yacy_search_server
