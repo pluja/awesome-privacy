@@ -555,6 +555,7 @@ Your searches say more about you than almost anything else, and the big engines 
 - **[Qwant](https://www.qwant.com/)** - French search engine, hosted in the EU, that doesn't track your searches.
 - **[SearXNG](https://docs.searxng.org/)** - Metasearch engine that queries other search services for you; use a [public instance](https://searx.space/) or host your own. <sub>self-host · AGPL-3.0</sub>
 - **[YaCy](https://yacy.net/)** - Peer-to-peer search engine where every user runs a node and shares the index.
+- **[GronnFalk](https://liamprosser77.github.io/docs/)** - Norwegian privacy metasearch engine that is super easy to host.
 
 ---
 
