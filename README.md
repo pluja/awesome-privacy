@@ -334,6 +334,7 @@ The big platforms profile you from everything you read, watch and like, and thei
 
 - **[Lemmy](https://join-lemmy.org/)** - Federated link aggregator and discussion forum, organized into communities like subreddits. <sub>ActivityPub · AGPL-3.0</sub>
 - **[Mbin](https://joinmbin.org/)** - Federated link aggregator with microblogging, the community-run continuation of kbin. <sub>ActivityPub · AGPL-3.0</sub>
+- **[Cloudbery](https://liamprosser77.github.io/cloudbery/)** - Open source private social media app great for finding friends and great for finding short videos. <sub>ActivityPub · MIT
 
 ##### Apps and frontends
 
