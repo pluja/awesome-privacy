@@ -846,6 +846,7 @@ Popular note apps store everything you write on their servers, usually readable 
 - **[AppFlowy](https://appflowy.com/)** - Notion alternative for docs, wikis and task boards that you can run locally or host yourself. `⚠️ website trackers` <sub>AGPL-3.0</sub>
 - **[HedgeDoc](https://hedgedoc.org/)** - Self-hosted collaborative Markdown editor for writing and sharing notes in real time, formerly CodiMD. <sub>self-host · AGPL-3.0</sub>
 - **[Joplin](https://github.com/laurent22/joplin)** - Markdown notes and to-dos with optional end-to-end encrypted sync through a server of your choice. <sub>[F-Droid](https://f-droid.org/packages/net.cozic.joplin/)</sub>
+- **[Knovum](https://github.com/madebyzan/knovum)** - Infinite-canvas workspace for notes, PDFs, audio and clipped pages, where the library stays on disk as a SQLite file and transcription, OCR and vector search run on-device. `⚠️ telemetry opt-out` <sub>MIT · macOS · Windows</sub>
 - **[Lockbook](https://lockbook.net)** - End-to-end encrypted notebook for notes, documents and drawings, as an Evernote alternative. <sub>Unlicense</sub>
 - **[Logseq](https://logseq.com/)** - Outliner for linked notes and journals, stored as plain Markdown files on your device. `⚠️ telemetry opt-out` <sub>AGPL-3.0 · [F-Droid](https://f-droid.org/packages/com.logseq.app/)</sub>
 - **[Memos](https://github.com/usememos/memos)** - Self-hosted hub for quick notes and memos, shown as a timeline. <sub>self-host · MIT</sub>
