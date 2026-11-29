@@ -48,6 +48,13 @@ recommend:
       url: https://www.qwant.com/
       description: French search engine, hosted in the EU, that doesn't track your searches.
       added: 2020-12-07
+    - name: SearchWala
+      url: https://github.com/SandeepAi369/SearchWala
+      repo: https://github.com/SandeepAi369/SearchWala
+      description: Local meta-search and answer engine written in Rust that queries 19 search engines with index-family consensus ranking, stores history locally in SQLite, and collects no telemetry.
+      tags:
+        - self-host
+        - no-account
     - name: SearXNG
       url: https://docs.searxng.org/
       repo: https://github.com/searxng/searxng
