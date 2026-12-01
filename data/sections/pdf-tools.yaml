@@ -27,7 +27,7 @@ recommend:
         - self-host
         - offline
     - name: PDFCraft
-      url: https://pdf-craft-vert.vercel.app/
+      url: https://usepdfcraft.xyz/
       repo: https://github.com/Vishnu-cod/pdf-craft
       description: Client-side PDF toolkit to compress under exact KB caps, e-sign, redact PII, and convert documents inside local browser memory.
       platforms:
