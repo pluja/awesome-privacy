@@ -68,3 +68,11 @@ recommend:
         - windows
       license: GPL-3.0
       added: 2022-07-28
+    - name: URnetwork
+      url: https://ur.io
+      repo: https://github.com/urnetwork
+      description: Encrypted proxy network that exits through members' residential connections instead of datacenter IP ranges; the provider does not learn who the user is on the relayed path.
+      tags:
+        - anonymous-account
+        - audited
+      package_id: com.bringyour.network
