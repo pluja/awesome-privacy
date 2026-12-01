@@ -25,6 +25,8 @@ recommend:
       added: 2021-05-01
       tags:
         - self-host
+      caveats:
+        - website-trackers
     - name: Pocketbase
       url: https://pocketbase.io/
       repo: https://ganigeorgiev.com/pocketbase/pocketbase

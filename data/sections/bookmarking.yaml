@@ -83,6 +83,8 @@ recommend:
       added: 2026-07-04
       tags:
         - self-host
+      caveats:
+        - website-trackers
     - name: Readeck
       url: https://readeck.org
       repo: https://codeberg.org/readeck/readeck

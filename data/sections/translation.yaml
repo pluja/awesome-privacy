@@ -52,6 +52,8 @@ subsections:
           tags:
             - offline
           added: 2025-08-26
+          caveats:
+            - website-trackers
   - title: Alternative Google Translate frontends
     term: alternative-frontend
     recommend:

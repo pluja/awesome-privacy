@@ -12,6 +12,8 @@ subsections:
           tags:
             - offline
           added: 2024-02-10
+          caveats:
+            - website-trackers
         - name: LibreChat
           url: https://www.librechat.ai/
           repo: https://github.com/LibreChat-AI/LibreChat
@@ -90,6 +92,7 @@ subsections:
           license: Apache-2.0
           caveats:
             - telemetry-opt-out
+            - website-trackers
           added: 2025-08-26
           children:
             - name: Zoo Code
@@ -203,6 +206,7 @@ subsections:
                 - offline
               caveats:
                 - closed-server
+                - website-trackers
               added: 2026-11-25
             - name: FUTO Voice Input
               url: https://voiceinput.futo.org/
