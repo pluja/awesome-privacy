@@ -746,6 +746,7 @@ Tools for checking what your devices and apps leak, and for cutting off what you
 - **[Metadata Cleaner](https://gitlab.com/rmnvgr/metadata-cleaner)** - Simple desktop app to view and remove file metadata, built on MAT2. <sub>Linux</sub>
 - **[Mobile Verification Toolkit](https://github.com/mvt-project/mvt)** - Amnesty International's tool for checking Android and iOS devices for traces of spyware such as Pegasus. `⚠️ source-available` <sub>CLI</sub>
 - **[OpenSnitch](https://github.com/evilsocket/opensnitch)** - Application firewall that asks before any program connects to the internet. <sub>Linux · GPL-3.0</sub>
+- **[Wiretap](https://github.com/aixisstudio/Wiretap)** - Application firewall and network monitor that correlates outbound flows with your presence, so data leaving while you are away raises a critical alert.
 - **[Wiretap](https://github.com/aixisstudio/Wiretap)** - Application firewall and network monitor that correlates outbound flows with your presence, so data leaving while you are away raises a critical alert. <sub>macOS · Windows · Linux · AGPL-3.0</sub>
 
 #### Android
