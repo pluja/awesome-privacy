@@ -4,9 +4,9 @@ intro: Embedded comment widgets load third-party trackers on every page that use
 avoid:
   items:
     - name: Disqus
-      reason: tracked visitors across sites for ad profiling without consent, Norway's regulator said in 2021.
+      reason: shared visitors' data with its parent company without valid consent, Norway's regulator ruled in 2024.
       tosdr: en_239
-      source: https://www.datatilsynet.no/en/news/2021/intent-to-issue--25-million-fine-to-disqus-inc/
+      source: https://www.datatilsynet.no/en/news/news-2024/reprimand-issued-to-disqus/
       site: https://disqus.com/
 recommend:
   entries:
