@@ -64,6 +64,18 @@ recommend:
       tags:
         - e2ee
       fdroid: true
+    - name: Knovum
+      url: https://madebyzan.github.io/knovum/
+      repo: https://github.com/madebyzan/knovum
+      description: Local-first workspace for notes, PDFs, webpages and recordings that keeps the library on your machine, runs transcription and search locally, and answers with citations back to the exact page or timestamp, as an alternative to NotebookLM.
+      platforms:
+        - macos
+        - windows
+      tags:
+        - offline
+        - no-account
+      caveats:
+        - telemetry-opt-out
     - name: Logseq
       url: https://logseq.com/
       repo: https://github.com/logseq/logseq
