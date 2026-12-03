@@ -67,7 +67,7 @@ recommend:
     - name: Knovum
       url: https://madebyzan.github.io/knovum/
       repo: https://github.com/madebyzan/knovum
-      description: Local-first workspace for notes, PDFs, webpages and recordings that keeps the library on your machine, runs transcription and search locally, and answers with citations back to the exact page or timestamp, as an alternative to NotebookLM.
+      description: A local-first AI knowledge workspace that keeps your notes, PDFs and recordings on your own machine, with answers cited to the exact page or timestamp.
       platforms:
         - macos
         - windows
