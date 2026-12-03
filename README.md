@@ -1132,6 +1132,7 @@ Mainstream photo editors push your work into their cloud and collect usage data 
 #### Web
 
 - **[miniPaint](https://github.com/viliusle/miniPaint)** - Photopea alternative that edits images entirely in your browser, with nothing sent to a server. <sub>Web</sub>
+- **[myonlineimages.top](https://myonlineimages.top/)** - Browser-local suite of 250+ open-source photo editing, EXIF scrubbing, compression, and format conversion tools; everything runs client-side with zero uploads and no account. <sub>Web · Open Source</sub>
 
 #### Desktop
 
