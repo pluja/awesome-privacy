@@ -334,6 +334,7 @@ The big platforms profile you from everything you read, watch and like, and thei
 
 - **[Lemmy](https://join-lemmy.org/)** - Federated link aggregator and discussion forum, organized into communities like subreddits. <sub>ActivityPub · AGPL-3.0</sub>
 - **[Mbin](https://joinmbin.org/)** - Federated link aggregator with microblogging, the community-run continuation of kbin. <sub>ActivityPub · AGPL-3.0</sub>
+- **[Cloudbery](https://liamprosser77.github.io/cloudbery/)** - Open source private social media app great for finding friends and great for finding short videos. <sub>ActivityPub · MIT
 
 ##### Apps and frontends
 
@@ -555,6 +556,7 @@ Your searches say more about you than almost anything else, and the big engines 
 - **[Qwant](https://www.qwant.com/)** - French search engine, hosted in the EU, that doesn't track your searches.
 - **[SearXNG](https://docs.searxng.org/)** - Metasearch engine that queries other search services for you; use a [public instance](https://searx.space/) or host your own. <sub>self-host · AGPL-3.0</sub>
 - **[YaCy](https://yacy.net/)** - Peer-to-peer search engine where every user runs a node and shares the index.
+- **[GronnFalk](https://liamprosser77.github.io/docs/)** - Norwegian privacy metasearch engine that is super easy to host.
 
 ---
 

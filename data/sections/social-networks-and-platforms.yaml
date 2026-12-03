@@ -255,6 +255,14 @@ subsections:
               tags:
                 - activitypub
               added: 2020-12-09
+              name: Cloudbery
+              url: https://liamprosser77.github.io/cloudbery/
+              repo: https://github.com/LiamProsser77/cloudbery
+              description: Open source private social media app great for finding friends and great for finding short videos.
+              license: MIT
+              tags:
+               -activitypub
+              added: 2026-11-28
             - name: Mbin
               url: https://joinmbin.org/
               repo: https://github.com/MbinOrg/mbin
