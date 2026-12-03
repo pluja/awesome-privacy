@@ -97,6 +97,8 @@ subsections:
           description: Kodi-based media center system for the Raspberry Pi and OSMC's own Vero boxes.
           license: GPL-2.0
           added: 2020-12-08
+          caveats:
+            - website-trackers
     notes: |-
       Kodi is an app, not an operating system, so you can also build your own setup: a [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) running Linux, plugged into your TV, with [KDE Connect](https://kdeconnect.kde.org/) to control playback from your phone.
 

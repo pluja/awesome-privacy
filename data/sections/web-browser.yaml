@@ -115,6 +115,8 @@ subsections:
             - windows
           license: MPL-2.0
           added: 2026-07-04
+          caveats:
+            - website-trackers
         - name: Mullvad Browser
           url: https://mullvad.net/en/browser/
           repo: https://gitlab.torproject.org/tpo/applications/mullvad-browser

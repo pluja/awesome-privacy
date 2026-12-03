@@ -55,14 +55,12 @@ recommend:
         - self-host
       added: 2021-05-23
     - name: Sunshine + Moonlight
-      url: https://app.lizardbyte.dev/Sunshine
-      repo: https://github.com/LizardByte/Sunshine
+      url: https://sunshine.lizardbyte.dev/
+      repo: https://github.com/SunshineStream/Sunshine
       description: Low-latency desktop and game streaming, with Sunshine on the host and Moonlight clients connecting to it.
       license: GPL-3.0
       tags:
         - self-host
-      caveats:
-        - website-trackers
       added: 2026-07-04
     - name: UltraVNC
       url: https://uvnc.com/

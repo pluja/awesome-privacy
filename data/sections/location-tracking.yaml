@@ -53,6 +53,8 @@ subsections:
           tags:
             - self-host
           added: 2024-09-05
+          caveats:
+            - website-trackers
   - title: Find My Device
     recommend:
       entries:

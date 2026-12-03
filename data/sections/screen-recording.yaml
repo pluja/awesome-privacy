@@ -12,8 +12,6 @@ recommend:
         - macos
         - windows
       license: GPL-2.0
-      caveats:
-        - website-trackers
       added: 2023-10-08
     - name: Screenity
       url: https://screenity.io/

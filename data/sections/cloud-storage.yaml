@@ -36,6 +36,8 @@ recommend:
       added: 2020-12-09
       tags:
         - self-host
+      caveats:
+        - website-trackers
     - name: Peergos
       url: https://peergos.org/
       repo: https://github.com/Peergos/Peergos
