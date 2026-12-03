@@ -64,6 +64,18 @@ recommend:
       tags:
         - e2ee
       fdroid: true
+    - name: Knovum
+      url: https://madebyzan.github.io/knovum/
+      repo: https://github.com/madebyzan/knovum
+      description: A local-first AI knowledge workspace that keeps your notes, PDFs and recordings on your own machine, with answers cited to the exact page or timestamp.
+      platforms:
+        - macos
+        - windows
+      tags:
+        - offline
+        - no-account
+      caveats:
+        - telemetry-opt-out
     - name: Logseq
       url: https://logseq.com/
       repo: https://github.com/logseq/logseq
