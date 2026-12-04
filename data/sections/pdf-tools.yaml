@@ -26,3 +26,9 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: FileForge
+      url: https://andronaft.github.io/FileForge/
+      repo: https://github.com/andronaft/FileForge
+      description: Browser extension and web app to merge, split and compress PDFs and convert images, with files processed on your device and never uploaded.
+      tags:
+        - offline
