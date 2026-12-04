@@ -21,6 +21,19 @@ recommend:
       added: 2021-02-10
       tags:
         - p2p
+    - name: Clipy
+      url: https://github.com/JunWeiUp/Clipy
+      repo: https://github.com/JunWeiUp/Clipy
+      description: Local-first cross-platform clipboard manager with encrypted LAN/relay sync and direct file transfer across macOS, Windows, and Android.
+      license: MIT
+      platforms:
+        - macos
+        - windows
+        - android
+      added: 2026-12-04
+      tags:
+        - e2ee
+        - p2p
     - name: Croc
       url: https://github.com/schollz/croc
       repo: https://github.com/schollz/croc
