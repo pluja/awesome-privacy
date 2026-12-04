@@ -799,6 +799,7 @@ Upload-and-share services keep a readable copy of your files on their servers an
 ✅ **Use instead**
 
 - **[Blaze](https://blaze.vercel.app/)** - Peer-to-peer file sharing in the browser, between two or more devices at once. `⚠️ website trackers` `💀 inactive` <sub>MIT</sub>
+- **[Clipy](https://github.com/JunWeiUp/Clipy)** - Local-first cross-platform clipboard manager with encrypted LAN/relay sync and direct file transfer across macOS, Windows, and Android. <sub>macOS · Windows · Android · MIT</sub>
 - **[Croc](https://github.com/schollz/croc)** - Sends files between two computers with end-to-end encryption, using a short code phrase. <sub>CLI · MIT</sub>
 - **[Gokapi](https://github.com/Forceu/Gokapi)** - Lightweight self-hosted alternative to Firefox Send, where only you can upload and links expire. <sub>self-host · AGPL-3.0</sub>
 - **[Localsend](https://localsend.org/)** - Shares files with nearby devices over your local network, with no internet connection or account needed. <sub>Apache-2.0 · [F-Droid](https://f-droid.org/packages/org.localsend.localsend_app/)</sub>
