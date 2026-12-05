@@ -87,6 +87,16 @@ subsections:
           added: 2021-01-12
           caveats:
             - telemetry-opt-out
+        - name: Donut Browser
+          url: https://donutbrowser.com/
+          repo: https://github.com/donutbrowser/donutbrowser
+          description: Anti-detect browser that keeps the fingerprint, cookies and proxy of each profile apart, so sites cannot link your identities.
+          platforms:
+            - linux
+            - macos
+            - windows
+          tags:
+            - no-account
         - name: Firefox
           url: https://www.firefox.com/en-US/
           repo: https://github.com/mozilla-firefox/firefox
