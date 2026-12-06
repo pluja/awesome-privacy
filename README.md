@@ -1610,6 +1610,7 @@ Cloud AI services see everything you type, tie it to your account and payment de
   - **[Zoo Code](https://www.zoocode.dev/)** - Community continuation of Roo Code, itself a Cline fork, after the Roo team archived it. <sub>fork · Apache-2.0</sub>
 - **[OpenCode](https://opencode.ai/)** - Coding agent that connects to local models or any of more than 75 model providers. <sub>MIT</sub>
 - **[Tabby](https://www.tabbyml.com/)** - Self-hosted code completion server that runs on your own hardware, an alternative to GitHub Copilot. `⚠️ telemetry opt-out` `⚠️ website trackers` <sub>self-host</sub>
+- **[Vault Semantic MCP](https://github.com/theluckystrike/vault-semantic-mcp)** - Local-first semantic search and context packer for Obsidian vaults and coding agents without sending private notes to external cloud services. <sub>MIT</sub>
 
 #### Text to Speech
 
