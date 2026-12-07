@@ -75,6 +75,16 @@ subsections:
           tags:
             - anonymous-account
           added: 2026-11-02
+        - name: VaelMail
+          url: https://vaelmail.com
+          description: Webmail hosted in Sweden using 16-digit account numbers with no phone or recovery email, opt-in encrypted mailbox storage, in-browser OpenPGP, Tor and I2P access, and Monero prepaid plans.
+          tags:
+            - anonymous-account
+            - no-kyc
+            - tor
+          caveats:
+            - closed-server
+          added: 2026-12-07
   - title: Self-hosted
     term: self-hosted
     recommend:
