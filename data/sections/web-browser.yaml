@@ -220,6 +220,12 @@ subsections:
               tags:
                 - offline
               added: 2022-02-02
+            - name: Emojery
+              url: https://emojery.app
+              repo: https://github.com/khasky/emojery
+              description: Emoji reactions beside the Like buttons of supported sites, with no trackers and counts anyone can recount from a public log.
+              platforms:
+                - browser
   - title: Browser Sync
     recommend:
       entries:
