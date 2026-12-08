@@ -528,6 +528,7 @@ Read what an add-on does before installing it. A badly chosen one can hurt your 
 ##### Useful Tools
 
 - **[SingleFile](https://github.com/gildas-lormeau/SingleFile)** - Saves a complete web page as a single HTML file you can open offline. <sub>Browser · AGPL-3.0</sub>
+- **[SellersKit](https://sellerskit.online) - 30 free, browser-based e-commerce calculators, 4x6 thermal label cropper, and CSV generators with zero server uploads.
 
 #### Browser Sync
 
