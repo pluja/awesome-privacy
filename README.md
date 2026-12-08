@@ -30,7 +30,7 @@
 [2FA](#2fa) · [Password Managers](#password-managers) · [Encryption](#encryption) · [Pastebin and Secret Sharing](#pastebin-and-secret-sharing) · [Privacy Tools](#privacy-tools) · [Whistleblowing](#whistleblowing)
 
 **📁 Files & Productivity**<br>
-[Cloud Storage](#cloud-storage) · [File Management and Sharing](#file-management-and-sharing) · [Download Manager](#download-manager) · [Notes and Tasks](#notes-and-tasks) · [Office](#office) · [PDF Tools](#pdf-tools) · [Calendar](#calendar) · [Bookmarking](#bookmarking) · [Forms](#forms) · [Databases](#databases)
+[Cloud Storage](#cloud-storage) · [File Management and Sharing](#file-management-and-sharing) · [Download Manager](#download-manager) · [Notes and Tasks](#notes-and-tasks) · [Office](#office) · [PDF Tools](#pdf-tools) · [Calendar](#calendar) · [Bookmarking](#bookmarking) · [Forms](#forms) · [Databases](#databases) [Tooleora](https://tooleora.online) - 63 free, client-side browser utilities for image compression, PDF tools, and calculators with zero server uploads.
 
 **🎬 Media & Creative**<br>
 [Media Streaming Platforms](#media-streaming-platforms) · [Music Recognition](#music-recognition) · [Photo Storage](#photo-storage) · [Photo Editing and Management](#photo-editing-and-management) · [Video Editing](#video-editing) · [Screen Recording](#screen-recording) · [Design Tools](#design-tools) · [Creator Tools](#creator-tools) · [Fonts](#fonts) · [Games](#games) · [Ebooks](#ebooks)
