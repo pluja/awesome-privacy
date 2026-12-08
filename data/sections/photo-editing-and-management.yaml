@@ -23,6 +23,14 @@ subsections:
           platforms:
             - web
           added: 2021-12-14
+        - name: ResizeImage.dev
+          url: https://resizeimage.dev/
+          description: Browser-based image resizer and converter that scales images to exact pixels or a percentage, crops them visually, and converts between JPG, PNG, WebP, HEIC, AVIF, TIFF, GIF and SVG entirely on your own device.
+          platforms:
+            - web
+          tags:
+            - no-account
+          added: 2026-12-08
   - title: Desktop
     recommend:
       entries:
