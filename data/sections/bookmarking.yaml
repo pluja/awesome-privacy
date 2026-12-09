@@ -93,6 +93,16 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: Shiye (Page Memory)
+      url: https://shiye.app/
+      repo: https://github.com/bearcatty/page-memory
+      description: Local-first Chrome extension that saves read pages and unread tabs into browser IndexedDB for offline full-text search without an account, with optional cloud sync.
+      platforms:
+        - browser
+      license: MIT
+      tags:
+        - no-account
+        - offline
 subsections:
   - title: Book and web annotations/highlights management
     recommend:
