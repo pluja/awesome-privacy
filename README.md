@@ -902,7 +902,6 @@ Most online PDF tools upload your document to their server before working on it,
 ✅ **Use instead**
 
 - **[BentoPDF](https://bentopdf.com/)** - Browser-based PDF toolkit to merge, split, compress, sign and redact, with files processed on your device. <sub>Web · self-host · AGPL-3.0</sub>
-- **[FileCompressor](https://github.com/guyuedumingx/filecompressor)** - Browser-local WebAssembly compressor for PDFs, Office files (`.docx`/`.pptx`/`.xlsx`), HEIC, and images with offline PWA mode and automated Playwright CI audits verifying 0 bytes uploaded. <sub>Web · Offline · MIT</sub>
 
 ---
 
