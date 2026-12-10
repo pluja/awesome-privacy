@@ -26,3 +26,14 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: FileCompressor
+      url: https://filecompressor.dev/
+      repo: https://github.com/guyuedumingx/filecompressor
+      description: Browser-local WebAssembly compressor for PDFs, Office files, HEIC, and images with offline PWA mode and automated Playwright CI audits verifying zero bytes uploaded.
+      platforms:
+        - web
+      tags:
+        - no-account
+        - offline
+      caveats:
+        - website-trackers
