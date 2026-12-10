@@ -207,6 +207,14 @@ subsections:
                 - browser
               license: GPL-3.0
               added: 2022-02-02
+            - name: wBlock
+              url: https://skula.me/project/wblock/
+              repo: https://github.com/0xCUB3/wBlock
+              description: Free, open-source Safari ad blocker for macOS, iOS, iPadOS, and visionOS with a custom Rust engine, up to 750,000 rules, userscripts, and zero telemetry.
+              platforms:
+                - browser
+              license: GPL-3.0
+              added: 2026-12-10
       - title: Useful Tools
         recommend:
           entries:
