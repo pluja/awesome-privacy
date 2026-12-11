@@ -3,6 +3,12 @@ slug: analytics
 intro: Analytics from Google, Facebook or Microsoft feeds your visitors' data into their ad businesses. These tools give you the numbers without profiling visitors, and most can run on your own server.
 recommend:
   entries:
+    - name: A7s
+      url: https://a7s.ai
+      repo: https://github.com/A7s-AI/a7s
+      description: Cookie-free web analytics with no personal data collection, plus AI crawler tracking and an MCP interface for coding agents.
+      caveats:
+        - closed-server
     - name: Ackee
       url: https://ackee.electerious.com/
       repo: https://github.com/electerious/Ackee
