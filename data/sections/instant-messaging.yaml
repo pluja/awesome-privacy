@@ -194,3 +194,18 @@ subsections:
           tags:
             - p2p
           added: 2020-12-07
+        - name: DigitalValut Logos
+          url: https://digitalvalut.github.io/logos-protocol/
+          repo: https://github.com/digitalvalut/logos-protocol
+          description: Peer-to-peer messenger for chat, calls and files, with no account and no phone number; its signalling protocol is modelled in Tamarin, ProVerif and TLA+.
+          license: Apache-2.0
+          platforms:
+            - android
+            - web
+          tags:
+            - p2p
+            - e2ee
+            - no-account
+          package_id: io.github.digitalvalut.logos
+          fdroid: true
+          added: 2026-12-11
