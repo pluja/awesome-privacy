@@ -47,6 +47,12 @@ subsections:
               platforms:
                 - android
               added: 2025-02-24
+        - name: Noble Browser
+          url: https://harvatechs.github.io/Noble/
+          repo: https://github.com/harvatechs/Noble
+          description: DeGoogled Android browser replacing Chromium with the Ladybird engine.
+          platforms:
+            - android
         - name: Privacy Browser
           url: https://www.stoutner.com/privacy-browser-android/
           repo: https://gitweb.stoutner.com/?p=PrivacyBrowserAndroid.git;a=summary
