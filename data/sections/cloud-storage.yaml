@@ -76,6 +76,10 @@ recommend:
       tags:
         - self-host
       added: 2026-11-02
+    - name: InlineStyle
+      url: https://www.inlinestyle.it/
+      repo: https://codeberg.org/inlinestyle
+      description: Open source, ad-free cloud hosted in the EU for files, docs, photos, video, music, email, games and personal websites.
 subsections:
   - title: Other useful tools
     recommend:
