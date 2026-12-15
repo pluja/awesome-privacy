@@ -758,6 +758,8 @@ Platforms for receiving leaks and reports without exposing the source. They run 
 
 ## 📁 Files & Productivity
 
+- [exif-strip-zero](https://github.com/AIsNeverDie/exif-strip-zero) - Zero-dependency, lossless binary EXIF, GPS, XMP & embedded thumbnail stripper for JPEG/PNG/WebP (`< 2ms`, MIT).
+
 ### Cloud Storage
 
 Mainstream cloud drives can read everything you upload and scan it on their servers. Prefer storage that encrypts files on your device before upload, or a server you run yourself.
