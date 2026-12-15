@@ -17,6 +17,15 @@ subsections:
           description: Local DNS proxy with encrypted DNS and anonymized relays, so resolvers can't link your lookups to your IP.
           license: ISC
           added: 2026-11-02
+        - name: exif-strip-zero
+          url: https://github.com/AIsNeverDie/exif-strip-zero
+          repo: https://github.com/AIsNeverDie/exif-strip-zero
+          description: Removes EXIF, GPS, XMP, IPTC and embedded thumbnail metadata from JPEG, PNG and WebP files locally without re-encoding.
+          platforms:
+            - cli
+          tags:
+            - offline
+            - no-account
         - name: MAT2
           url: https://github.com/jvoisin/mat2
           repo: https://github.com/jvoisin/mat2
