@@ -13,6 +13,7 @@ avoid:
       tosdr: en_6244
       exodus: com.smallpdf.app.android
       site: https://smallpdf.com/
+
 recommend:
   entries:
     - name: BentoPDF
@@ -26,3 +27,9 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: LegalBates
+      url: https://www.legalbates.com/
+      description: Browser-based legal PDF toolkit for Bates stamping, flattened redaction, exhibit labeling, and metadata stripping, with files processed locally on your device.
+      added: 2026-12-15
+      platforms:
+        - web
