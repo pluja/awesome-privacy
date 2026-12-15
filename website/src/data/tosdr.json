@@ -10,19 +10,19 @@
    "Your data may be processed and stored anywhere in the world",
    "Third-party cookies are used for statistics"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_1817": {
   "service": "Notion",
   "grade": "C",
   "points": [
    "Information is gathered about you through third parties",
-   "Extra data may be collected about you through promotions",
    "Third-party cookies are used for statistics",
    "You must provide your identifiable information",
-   "Your data may be processed and stored anywhere in the world"
+   "Your data may be processed and stored anywhere in the world",
+   "Extra data may be collected about you through promotions"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_182": {
   "service": "Facebook",
@@ -35,20 +35,20 @@
    "You are tracked via web beacons, tracking pixels, browser fingerprinting, and/or device fingerprinting",
    "This service shares your personal data with third parties that are not essential to its operation"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_185": {
   "service": "Netflix",
   "grade": "D",
   "points": [
-   "Location data may be collected, used and/or shared",
-   "Referring and/or exit pages are tracked",
-   "Third-party cookies are used for advertising",
-   "Information is gathered about you through third parties",
-   "Your personal data may be used for marketing purposes",
+   "Sensitive data is collected and shared to target advertising",
+   "You may be tracked on other websites",
+   "Extra data may be collected about you through promotions",
+   "Tracking pixels are used in service-to-user communication",
+   "Many different types of personal data are collected",
    "Your biometric data is collected"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_190": {
   "service": "Amazon",
@@ -61,7 +61,7 @@
    "Your provided identifiable information is actively checked by the service",
    "Your personal data may be used for marketing purposes"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_194": {
   "service": "Reddit",
@@ -74,7 +74,7 @@
    "Location data may be collected, used and/or shared",
    "Information is gathered about you through third parties"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_195": {
   "service": "X (Twitter)",
@@ -87,7 +87,7 @@
    "This service assumes no liability for unauthorized access to your personal information",
    "Your biometric data is collected"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_198": {
   "service": "WhatsApp",
@@ -100,27 +100,24 @@
    "Many different types of personal data are collected",
    "This service shares your personal data with third parties that are not essential to its operation"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_200": {
   "service": "Twitch",
-  "grade": "D",
+  "grade": "E",
   "points": [
    "Third-party cookies are used for advertising",
    "Third-party cookies are used for statistics",
    "Third-party cookies are employed, but with opt out instructions",
    "You are being tracked via social media cookies/pixels"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_206": {
   "service": "Slack",
-  "grade": "C",
-  "points": [
-   "Your personal data is used for automated decision-making, profiling or AI training",
-   "Extra data may be collected about you through promotions"
-  ],
-  "checked": "2026-11-04"
+  "grade": null,
+  "points": [],
+  "checked": "2026-12-15"
  },
  "en_207": {
   "service": "Evernote",
@@ -133,13 +130,13 @@
    "Information is gathered about you through third parties",
    "Location data may be collected, used and/or shared"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2073": {
   "service": "DeepL Translator",
   "grade": "C",
   "points": [],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2131": {
   "service": "Zapier",
@@ -149,7 +146,7 @@
    "Many different types of personal data are collected",
    "Your personal data may be used for marketing purposes"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_214": {
   "service": "WeTransfer",
@@ -162,7 +159,7 @@
    "Your personal data may be used for marketing purposes",
    "Your personal data is used to employ targeted third-party advertising"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_217": {
   "service": "Google",
@@ -175,7 +172,7 @@
    "Your personal data is used for automated decision-making, profiling or AI training",
    "This service receives your precise location through GPS coordinates"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_219": {
   "service": "Instagram",
@@ -188,32 +185,25 @@
    "Many different types of personal data are collected",
    "You are being tracked via social media cookies/pixels"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2198": {
   "service": "Zoom Video Communications",
-  "grade": "D",
-  "points": [
-   "You are tracked via web beacons, tracking pixels, browser fingerprinting, and/or device fingerprinting",
-   "Your personal data may be sold unless you opt out",
-   "Information is gathered about you through third parties",
-   "Referring and/or exit pages are tracked",
-   "Location data may be collected, used and/or shared",
-   "Third-party cookies are employed, but with opt out instructions"
-  ],
-  "checked": "2026-11-04"
+  "grade": "C",
+  "points": [],
+  "checked": "2026-12-15"
  },
  "en_2207": {
   "service": "hCaptcha",
   "grade": "D",
   "points": [
-   "You are tracked via web beacons, tracking pixels, browser fingerprinting, and/or device fingerprinting",
    "You must provide your identifiable information",
    "Your provided identifiable information is actively checked by the service",
    "Information is gathered about you through third parties",
-   "You must provide your legal name, pseudonyms are not allowed"
+   "You must provide your legal name, pseudonyms are not allowed",
+   "You are tracked via web beacons, tracking pixels, browser fingerprinting, and/or device fingerprinting"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_224": {
   "service": "Bitly",
@@ -222,7 +212,7 @@
    "Your personal information is used for many different purposes",
    "You are tracked via web beacons, tracking pixels, browser fingerprinting, and/or device fingerprinting"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_225": {
   "service": "Spotify",
@@ -235,7 +225,7 @@
    "Location data may be collected, used and/or shared",
    "Your profile is combined across various products"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2256": {
   "service": "Fandom",
@@ -248,7 +238,7 @@
    "You may be tracked on other websites",
    "Extra data may be collected about you through promotions"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_230": {
   "service": "PayPal",
@@ -261,7 +251,7 @@
    "Your personal information is used for many different purposes",
    "Location data may be collected, used and/or shared"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_236": {
   "service": "IFTTT",
@@ -274,11 +264,11 @@
    "Third-party cookies are used for statistics",
    "This service shares your personal data with third parties that are not essential to its operation"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_239": {
   "service": "Disqus",
-  "grade": "D",
+  "grade": "C",
   "points": [
    "This service shares your personal data with third parties that are not essential to its operation",
    "Your data may be processed and stored anywhere in the world",
@@ -286,7 +276,7 @@
    "Tracking pixels are used in service-to-user communication",
    "Third-party cookies are used for advertising"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_244": {
   "service": "Microsoft Services",
@@ -299,7 +289,7 @@
    "Third-party cookies are used for advertising",
    "You are being tracked via social media cookies/pixels"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2444": {
   "service": "Amazon Prime Video",
@@ -312,7 +302,7 @@
    "Your profile is combined across various products",
    "Your personal data is used to employ targeted third-party advertising"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_270": {
   "service": "Dropbox",
@@ -325,7 +315,7 @@
    "Tracking pixels are used in service-to-user communication",
    "Many different types of personal data are collected"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_274": {
   "service": "YouTube",
@@ -338,7 +328,7 @@
    "Referring and/or exit pages are tracked",
    "App required for this service requires broad device permissions"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2745": {
   "service": "Disney+",
@@ -351,7 +341,7 @@
    "This service assumes no liability for unauthorized access to your personal information",
    "Information is gathered about you through third parties"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_276": {
   "service": "SoundCloud",
@@ -364,20 +354,20 @@
    "Referring and/or exit pages are tracked",
    "Location data may be collected, used and/or shared"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_297": {
   "service": "GitHub",
   "grade": "D",
   "points": [
-   "This service assumes no liability for unauthorized access to your personal information",
+   "Your personal data is used for automated decision-making, profiling or AI training",
    "Third-party cookies are used for advertising",
    "You are being tracked via social media cookies/pixels",
    "Information is gathered about you through third parties",
    "Referring and/or exit pages are tracked",
    "Tracking pixels are used in service-to-user communication"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_2986": {
   "service": "VSCO",
@@ -389,7 +379,7 @@
    "This service shares your personal data with third parties that are not essential to its operation",
    "Third-party cookies are used for advertising"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_309": {
   "service": "Yahoo!",
@@ -402,7 +392,7 @@
    "Your personal data may be used for marketing purposes",
    "Location data may be collected, used and/or shared"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_313": {
   "service": "IMDb",
@@ -415,7 +405,7 @@
    "Location data may be collected, used and/or shared",
    "Many different types of personal data are collected"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_325": {
   "service": "Imgur",
@@ -425,7 +415,7 @@
    "Third-party cookies are used for statistics",
    "Your personal data is used to employ targeted third-party advertising"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_462": {
   "service": "Tinder",
@@ -438,7 +428,7 @@
    "Your profile is combined across various products",
    "Third-party cookies are used for advertising"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_536": {
   "service": "Discord",
@@ -451,13 +441,13 @@
    "You are being tracked via social media cookies/pixels",
    "App required for this service requires broad device permissions"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_6244": {
   "service": "smallpdf",
   "grade": "C",
   "points": [],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_7468": {
   "service": "Splitwise",
@@ -465,7 +455,7 @@
   "points": [
    "Your personal data may be disclosed to comply with government requests without notice to you"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_7842": {
   "service": "I Love PDF",
@@ -473,7 +463,7 @@
   "points": [
    "Third-party cookies are used for statistics"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  },
  "en_860": {
   "service": "Yandex",
@@ -486,6 +476,6 @@
    "App required for this service requires broad device permissions",
    "You must provide your identifiable information"
   ],
-  "checked": "2026-11-04"
+  "checked": "2026-12-15"
  }
 }
