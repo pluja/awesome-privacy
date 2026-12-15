@@ -27,11 +27,9 @@ recommend:
       tags:
         - self-host
         - offline
-      - name: LegalBates
+    - name: LegalBates
       url: https://www.legalbates.com/
       repo: https://github.com/faixu/legalbates
       description: Browser-based legal PDF toolkit for Bates stamping, flattened redaction, exhibit labeling, and metadata stripping, with files processed locally on your device.
-      caveats:
-        - website-trackers
       platforms:
         - web
