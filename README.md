@@ -1028,6 +1028,7 @@ These clients cut out Spotify's own apps and their tracking, but you still strea
 
 An unofficial app for a service you already use, usually without its ads or tracking. Your account stays with that service, and using an unofficial app can break its rules.
 
+- **[Mooziac](https://mooziac.pages.dev/)** - Native YouTube Music & 4K YouTube client with synchronized lyrics, SponsorBlock, Listen Along rooms, and zero telemetry. <sub>macOS · Windows · Android · GPL-3.0 · [Source](https://github.com/shirkeharsh/mooziac)</sub>
 - **[SimpMusic](https://simpmusic.org/)** - YouTube Music client with no ads and SponsorBlock built in, successor to the discontinued ViMusic and RiMusic. `⚠️ website trackers` <sub>Android · Desktop · GPL-3.0 · [F-Droid](https://f-droid.org/packages/com.maxrave.simpmusic/)</sub>
 
 ##### Deezer alternative clients
