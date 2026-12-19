@@ -225,6 +225,10 @@ subsections:
               repo: https://github.com/silverstein/minutes
               description: Records and transcribes meetings and voice memos on your device, with search over the history for local AI tools.
               added: 2026-11-04
+            - name: NexQ
+              url: https://getnexq.com/
+              repo: https://github.com/naxhq/NexQ
+              description: Desktop meeting assistant that transcribes both sides of a call on your computer with no bot joining, and sends nothing to an online service unless you pick one.
             - name: OpenWhispr
               url: https://openwhispr.com/
               repo: https://github.com/OpenWhispr/openwhispr
