@@ -3,6 +3,20 @@ slug: developer-tools
 intro: Many developer tools phone home with usage data and sometimes snippets of your code. These run locally and keep your work on your machine.
 recommend:
   entries:
+    - name: anclav
+      url: https://anclav.sh/
+      repo: https://github.com/anclav-dev/anclav
+      description: Runs AI coding agents and isolated Linux workspaces inside local Debian microVMs with per-workspace fail-closed networking (WireGuard, SOCKS5, HTTP, SSH, Tor) and an isolated browser.
+      platforms:
+        - linux
+        - macos
+        - windows
+        - cli
+      license: AGPL-3.0
+      tags:
+        - no-account
+        - tor
+      added: 2026-12-21
     - name: Beekeeper Studio
       url: https://www.beekeeperstudio.io
       repo: https://github.com/beekeeper-studio/beekeeper-studio
