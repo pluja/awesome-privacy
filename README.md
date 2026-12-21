@@ -506,6 +506,7 @@ Your browser sees everything you do online, and the big ones are built by ad and
   - **[LibreWolf](https://librewolf.net/)** - Firefox fork with telemetry removed, stricter defaults and uBlock Origin built in. <sub>Linux · macOS · Windows</sub>
 - **[Floorp](https://floorp.app/)** - Firefox fork with telemetry disabled and extensive layout customization. `⚠️ website trackers` <sub>Linux · macOS · Windows · MPL-2.0</sub>
 - **[Mullvad Browser](https://mullvad.net/en/browser/)** - Tor Browser's anti-fingerprinting without the Tor network, made by the Tor Project and Mullvad. <sub>Linux · macOS · Windows</sub>
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 - **[Tor Browser](https://www.torproject.org/)** - Hardened Firefox that routes your traffic through the Tor network to resist tracking and censorship. <sub>Android · Linux · macOS · Windows</sub>
 - **[Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium)** - Chromium with Google's web services and background requests stripped out. <sub>Linux · macOS · Windows · BSD-3-Clause</sub>
 - **[Zen Browser](https://zen-browser.app/)** - Firefox-based browser with vertical tabs and workspaces, keeping Firefox's tracking protection on by default. <sub>Linux · macOS · Windows · MPL-2.0</sub>
