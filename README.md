@@ -519,6 +519,7 @@ Read what an add-on does before installing it. A badly chosen one can hurt your 
 > [!TIP]
 > In uBlock Origin, read about the [blocking modes](https://github.com/gorhill/uBlock/wiki/Blocking-mode) and pick one. Turning on EasyList Cookie under Filter lists > Annoyances hides most cookie banners.
 
+- **[Formise Zero-Upload PDF Toolkit](https://github.com/leonvarga-dev/formise-chrome-extension)** - Open-source Manifest V3 extension that inspects PDFs strictly in local RAM for embedded scripts, Dynamic XFA locks, and size limits with zero uploads and minimal `contextMenus`-only permissions. <sub>Browser · MIT</sub>
 - **[ClearURLs](https://clearurls.xyz/)** - Strips tracking parameters from links and URLs. <sub>Browser · LGPL-3.0</sub>
 - **[LibRedirect](https://libredirect.manerakai.com/)** - Redirects YouTube, Reddit, Google Maps and other sites to privacy-friendly front ends, successor to Privacy Redirect. <sub>Browser · GPL-3.0</sub>
   - **[Predirect](https://github.com/pritkr/predirect)** - Similar extension built on Manifest V3 with minimal permissions, for Chromium browsers that no longer run older extensions. <sub>Browser · GPL-3.0</sub>
