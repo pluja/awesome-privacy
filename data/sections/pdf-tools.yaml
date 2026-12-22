@@ -26,3 +26,15 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: visa-pdf-preflight
+      url: https://spousepacket.com/
+      repo: https://github.com/jason11758/visa-pdf-preflight
+      description: Zero-upload offline CLI and browser-side visa PDF preflight tool to check PDFs for hidden encryption locks, XFA layers, unsafe filenames, and immigration portal file size caps.
+      license: MIT
+      added: 2026-12-22
+      platforms:
+        - cli
+        - web
+      tags:
+        - offline
+        - no-account
