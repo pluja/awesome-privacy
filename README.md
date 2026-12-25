@@ -902,6 +902,7 @@ Most online PDF tools upload your document to their server before working on it,
 ✅ **Use instead**
 
 - **[BentoPDF](https://bentopdf.com/)** - Browser-based PDF toolkit to merge, split, compress, sign and redact, with files processed on your device. <sub>Web · self-host · AGPL-3.0</sub>
+- **[bank-statement-audit](https://github.com/n9896027/bank-statement-audit)** - Offline, zero-network Python CLI that audits exported bank statements (QBO, OFX, IIF, CSV) for exact-cent balance errors and duplicate FITIDs, plus a 30-PDF synthetic parser benchmark. <sub>CLI · MIT</sub>
 
 ---
 
