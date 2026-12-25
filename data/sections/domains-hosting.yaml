@@ -13,6 +13,9 @@ recommend:
       tags:
         - no-kyc
       added: 2026-07-04
+    - name: NoctHost
+      url: https://nocthost.com/crypto-vps
+      description: EU-registered (Estonia, AS218109) NVMe KVM hosting in Amsterdam and Frankfurt with GDPR data minimisation and BTC, XMR, USDT, and USDC payments.
     - name: OrangeWebsite
       url: https://orangewebsite.com/
       description: Icelandic web host focused on free speech, with anonymous signup and cryptocurrency or cash payment.
