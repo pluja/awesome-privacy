@@ -18,6 +18,13 @@ recommend:
       description: Directory of direct links for deleting your accounts from web services, rated by difficulty; sister project [JustGetMyData](https://github.com/daviddavo/jgmd) covers getting your data out.
       license: MIT
       added: 2026-11-02
+    - name: Offline Efficiency Toolkit
+      url: https://nicaima009-ctrl.github.io/offline-efficiency-toolkit/
+      repo: https://github.com/nicaima009-ctrl/offline-efficiency-toolkit
+      description: Single-file HTML utilities for local CSV encoding rescue, chunked SHA-256/512 hashing, and binary metadata inspection with browser-enforced `connect-src 'none'` CSP.
+      tags:
+        - offline
+        - no-account
     - name: OpenTabletDriver
       url: https://opentabletdriver.net/
       repo: https://github.com/OpenTabletDriver/OpenTabletDriver
