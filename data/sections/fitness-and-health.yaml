@@ -109,6 +109,17 @@ subsections:
           caveats:
             - website-trackers
           added: 2024-04-30
+        - name: Mooneva Cycle
+          url: https://github.com/aradar46/Mooneva-Cycle-Private-Period-Tracker
+          repo: https://github.com/aradar46/Mooneva-Cycle-Private-Period-Tracker
+          description: Period and cycle tracker that keeps your data encrypted on your device, with no account.
+          platforms:
+            - android
+            - ios
+          tags:
+            - offline
+            - no-account
+          package_id: com.mooneva.app
         - name: Periodical
           url: https://codeberg.org/askaaron/periodical
           repo: https://codeberg.org/askaaron/periodical
