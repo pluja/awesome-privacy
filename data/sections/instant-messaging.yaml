@@ -103,6 +103,13 @@ subsections:
           package_id: com.b44t.messenger
           added: 2020-12-07
           fdroid: true
+        - name: Sãso
+          url: https://xionia.uk/
+          repo: https://github.com/mamanga1/xionia-dist
+          description: Sovereign peer-to-peer messenger with hybrid post-quantum encryption and direct NAT traversal without central servers.
+          tags:
+            - no-account
+          package_id: com.xionia.sanjorge
         - name: Session
           url: https://getsession.org/
           repo: https://github.com/session-foundation/session-android
