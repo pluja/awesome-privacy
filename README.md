@@ -75,6 +75,7 @@ Many independently run servers talk to each other, so there is no single point o
 - **[Matrix (Protocol)](https://matrix.org/)** - Open standard for federated chat and calls, with end-to-end encryption between clients. <sub>Apache-2.0</sub>
   - **[Cinny](https://cinny.in/)** - Matrix client with a clean, minimal interface. <sub>AGPL-3.0</sub>
   - **[Element](https://element.io/)** - The flagship Matrix client, with end-to-end encryption on by default for private chats. `⚠️ website trackers` <sub>AGPL-3.0</sub>
+- **[Sãso (XionIA)](https://xionia.uk/)** - Sovereign P2P messenger with post-quantum hybrid E2E encryption (Noise IKpsk2 / ML-KEM-768), real-time direct NAT traversal (ICE), and no phone number or central servers needed. <sub>Android · Linux · Windows · AGPL-3.0 · [Source](https://github.com/mamanga1/xionia-dist) · [F-Droid](https://xionia.uk/fdroid/repo/)</sub>
 - **[Session](https://getsession.org/)** - Messenger that needs no phone number and routes messages through an onion network of community-run nodes. <sub>GPL-3.0 · [F-Droid](https://f-droid.org/packages/network.loki.messenger.fdroid/)</sub>
 - **[SimpleX Chat](https://simplex.chat/)** - Messenger with no user IDs at all, so its servers can't see who talks to whom. <sub>AGPL-3.0 · [F-Droid](https://f-droid.org/packages/chat.simplex.app/)</sub>
 
