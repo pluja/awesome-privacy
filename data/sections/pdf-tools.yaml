@@ -26,3 +26,14 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: Easy Seal
+      url: https://seal.oncebench.com/en
+      repo: https://github.com/youyinian288/easy-seal-opensource
+      description: 100% browser-local PDF stamper, seal maker, and stamp background remover with vector-safe flattening and offline PWA support.
+      license: MIT
+      added: 2026-12-29
+      platforms:
+        - web
+        - ios
+      tags:
+        - offline
