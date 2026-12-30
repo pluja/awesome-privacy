@@ -902,6 +902,7 @@ Most online PDF tools upload your document to their server before working on it,
 ✅ **Use instead**
 
 - **[BentoPDF](https://bentopdf.com/)** - Browser-based PDF toolkit to merge, split, compress, sign and redact, with files processed on your device. <sub>Web · self-host · AGPL-3.0</sub>
+- **[Finrowly](https://finrowly.com)** - Converts bank statement PDFs into Excel or CSV in your browser; the file never leaves your device. Free tier covers text-based statements. <sub>Web · closed-source · freemium</sub>
 
 ---
 
