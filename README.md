@@ -902,7 +902,6 @@ Most online PDF tools upload your document to their server before working on it,
 ✅ **Use instead**
 
 - **[BentoPDF](https://bentopdf.com/)** - Browser-based PDF toolkit to merge, split, compress, sign and redact, with files processed on your device. <sub>Web · self-host · AGPL-3.0</sub>
-- **[Easy Seal](https://seal.oncebench.com/en)** - 100% browser-local PDF stamper, seal maker, and stamp background remover with vector-safe flattening and offline PWA support. <sub>Web · iOS · MIT</sub>
 
 ---
 
