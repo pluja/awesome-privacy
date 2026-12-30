@@ -26,3 +26,13 @@ recommend:
       tags:
         - self-host
         - offline
+    - name: Easy Seal
+      url: https://seal.oncebench.com/en
+      repo: https://github.com/youyinian288/easy-seal-opensource
+      description: Browser-based PDF stamper, seal maker, and stamp background remover that processes files locally on your device without uploads.
+      platforms:
+        - web
+        - ios
+      tags:
+        - no-account
+        - offline
