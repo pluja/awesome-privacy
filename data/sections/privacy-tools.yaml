@@ -26,6 +26,14 @@ subsections:
             - cli
           license: LGPL-3.0
           added: 2026-09-30
+        - name: LocalMetaClean
+          url: https://localmetaclean.com/
+          repo: https://github.com/wangbohua2942/mp4-atom-stripper
+          description: Browser-based, zero-upload viewer and lossless metadata stripper for MP4/MOV/M4V videos, PDFs, and JPG/PNG/WebP photos.
+          platforms:
+            - web
+          license: MIT
+          added: 2026-12-30
         - name: Metadata Cleaner
           url: https://gitlab.com/rmnvgr/metadata-cleaner
           repo: https://gitlab.com/rmnvgr/metadata-cleaner
