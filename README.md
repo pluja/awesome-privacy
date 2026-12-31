@@ -1132,6 +1132,7 @@ Mainstream photo editors push your work into their cloud and collect usage data 
 #### Web
 
 - **[miniPaint](https://github.com/viliusle/miniPaint)** - Photopea alternative that edits images entirely in your browser, with nothing sent to a server. <sub>Web</sub>
+- **[TurnImageInto](https://github.com/doublewater777/canvas-image-tools)** - Suite of free browser-only image converters (transparent PNG, pixel art, cross-stitch charts, silhouette, recolor) that never upload your files. <sub>Web · [site](https://turnimageinto.com/)</sub>
 
 #### Desktop
 
