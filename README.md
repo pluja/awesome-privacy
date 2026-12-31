@@ -1132,6 +1132,7 @@ Mainstream photo editors push your work into their cloud and collect usage data 
 #### Web
 
 - **[miniPaint](https://github.com/viliusle/miniPaint)** - Photopea alternative that edits images entirely in your browser, with nothing sent to a server. <sub>Web</sub>
+- **[APEXER Free Tools](https://apexerai.com/en/free-tools)** - Seven zero-login, client-side browser utilities for image white-background RGB 255 audits, batch resizing with white padding, transparent PNG edge checks, XMP/ICC/EXIF reading, detail-page slicing, and video safe zones, running locally with nothing sent to a server. <sub>Web</sub>
 
 #### Desktop
 
