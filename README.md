@@ -1210,6 +1210,7 @@ Adobe's tools collect data through [Creative Cloud](https://tosdr.org/en/service
 
 Riverside.fm, Restream and Camtasia are closed source, and the hosted ones route your recordings and guests through their servers. These tools run locally or connect people peer to peer.
 
+- **[MoCard](https://github.com/2455418937wang-coder/mocard)** - Client-side browser studio for Markdown carousel cards, screenshot mockups, ATS resumes and invoices with zero server uploads. <sub>Web · MIT</sub>
 - **[OBS Studio](https://obsproject.com/)** - Video recording and live streaming studio that records everything locally. `⚠️ website trackers` <sub>Linux · macOS · Windows · GPL-2.0</sub>
 - **[Screenity](https://screenity.io/)** - Screen recorder and annotation tool for Chrome that keeps your videos on your device, with no sign-in. <sub>Browser · GPL-3.0</sub>
 - **[VDO.Ninja](https://vdo.ninja/)** - Brings remote cameras and guests into OBS or other studio software over peer-to-peer WebRTC. <sub>Web · AGPL-3.0</sub>
