@@ -21,7 +21,7 @@ recommend:
       added: 2026-11-02
     - name: MeshCentral
       url: https://meshcentral.com/
-      repo: https://github.com/Ylianst/MeshCentral
+      repo: https://github.com/MeshCentral-org/MeshCentral
       description: Self-hosted web server for managing and remotely controlling many devices from a browser.
       license: Apache-2.0
       tags:

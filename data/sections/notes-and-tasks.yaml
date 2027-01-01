@@ -224,6 +224,7 @@ recommend:
       license: GPL-3.0
       caveats:
         - website-trackers
+        - play-store-trackers
       package_id: org.tasks
       added: 2026-07-04
       tags:
