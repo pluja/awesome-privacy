@@ -149,8 +149,8 @@ subsections:
           license: GPL-3.0
           added: 2023-04-28
         - name: Universal Throat
-          url: https://babysor.github.io/UniversalThroat/
-          repo: https://github.com/babysor/UniversalThroat
+          url: https://babysor.github.io/UniThroat/
+          repo: https://github.com/babysor/UniThroat
           description: Local 3D physical vocal tract synthesizer in Rust and WebAssembly that runs offline in the browser or CLI without cloud APIs or stored audio samples.
   - title: Speech to Text
     subsections:
