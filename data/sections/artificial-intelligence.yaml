@@ -103,6 +103,22 @@ subsections:
               tags:
                 - fork
               added: 2026-07-04
+        - name: CodeNomad
+          url: https://neuralnomadsai.org/
+          repo: https://github.com/NeuralNomadsAI/CodeNomad
+          description: Native Rust workspace for OpenCode that keeps sessions, model keys, and HTTPS-paired remote access on your own machine with no cloud account.
+          platforms:
+            - android
+            - ios
+            - linux
+            - macos
+            - windows
+            - web
+          license: MIT
+          tags:
+            - self-host
+            - no-account
+          added: 2027-01-01
         - name: OpenCode
           url: https://opencode.ai/
           repo: https://github.com/anomalyco/opencode
