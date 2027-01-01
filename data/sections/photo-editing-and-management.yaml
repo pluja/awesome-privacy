@@ -16,6 +16,13 @@ subsections:
   - title: Web
     recommend:
       entries:
+        - name: APEXER Free Tools
+          url: https://apexerai.com/en/free-tools
+          repo: https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist
+          description: Seven browser-local image and video preflight utilities (white-background RGB 255 audit, batch resize with padding, PNG edge check, XMP/ICC/EXIF reader, detail-page slicer, video safe zones) with nothing sent to a server.
+          platforms:
+            - web
+          added: 2027-01-01
         - name: miniPaint
           url: https://github.com/viliusle/miniPaint
           repo: https://github.com/viliusle/miniPaint
