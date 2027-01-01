@@ -74,6 +74,8 @@ subsections:
           tags:
             - e2ee
           added: 2025-10-20
+          caveats:
+            - website-trackers
   - title: AI Coding
     recommend:
       entries:

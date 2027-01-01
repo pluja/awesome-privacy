@@ -76,8 +76,6 @@ recommend:
       package_id: org.jitsi.meet
       added: 2020-12-07
       fdroid: true
-      caveats:
-        - play-store-trackers
     - name: MiroTalk P2P
       url: https://p2p.mirotalk.com/
       repo: https://github.com/miroslavpejic85/mirotalk

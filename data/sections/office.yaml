@@ -53,6 +53,8 @@ recommend:
       added: 2021-06-03
       tags:
         - self-host
+      caveats:
+        - website-trackers
     - name: Fileverse
       url: https://fileverse.io
       description: End-to-end encrypted workspace and collaboration apps, as an alternative to Google Workspace.

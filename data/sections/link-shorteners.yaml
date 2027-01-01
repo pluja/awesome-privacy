@@ -25,7 +25,7 @@ recommend:
       added: 2022-04-30
     - name: Shlink
       url: https://shlink.io/
-      repo: https://github.com/shlinkio/shlink
+      repo: https://github.com/getshlink/shlink
       description: Self-hosted shortener that keeps its click statistics on your own server.
       license: MIT
       tags:

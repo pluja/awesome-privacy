@@ -31,7 +31,7 @@ recommend:
       added: 2023-01-12
     - name: OpenCut
       url: https://opencut.app/
-      repo: https://github.com/OpenCut-app/OpenCut
+      repo: https://github.com/OpenCut-app/editor
       description: CapCut alternative, still in beta.
       license: MIT
       added: 2025-07-21
