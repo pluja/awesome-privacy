@@ -1865,6 +1865,7 @@ Privacy and security don't always come together. Google's systems are secure and
 Privacy and anonymity don't always come together either. Signal doesn't collect what you say, who you talk to or how you use the app, so it offers strong privacy, but it isn't anonymous: you register with a phone number, which is often tied to your identity.
 
 Some services offer all three. This list focuses on privacy: alternatives that give you control over your data and don't collect or sell it.
+- [Neo Cortex PDF Tools](https://neocortexai.in/pdf-tools) - 40+ free browser-based PDF tools (compress, merge, split, redact, sign, OCR) running 100% locally with zero file uploads.
 
 ## Legend
 
