@@ -23,6 +23,14 @@ avoid:
       site: https://discord.com/
 recommend:
   entries:
+    - name: Alook
+      url: https://alook.ai/slack-alternative
+      repo: https://github.com/alookai/alook
+      description: Open-source multiplayer AI team chat and free Slack alternative for teams, clients, and local agents.
+      license: Apache-2.0
+      tags:
+        - self-host
+      added: 2027-01-01
     - name: Zulip
       url: https://zulip.com/
       repo: https://github.com/zulip/zulip
