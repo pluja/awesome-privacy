@@ -698,7 +698,6 @@ Encryption keeps your files unreadable to anyone without the key, whether a lapt
 
 - **[age](https://age-encryption.org)** - Simple, modern file encryption with small keys and nothing to configure. <sub>CLI · BSD-3-Clause</sub>
 - **[Cryptomator](https://cryptomator.org/)** - Encrypts files on your device before they reach any cloud storage provider. <sub>GPL-3.0 · [F-Droid](https://f-droid.org/packages/org.cryptomator.lite/)</sub>
-- **[Dunyan](https://github.com/Zq1641/dunyan)** - Offline, zero-dependency steganographic encryption desktop app (X25519 + Scrypt + ChaCha20-Poly1305) that disguises short messages as classical Chinese prose. <sub>macOS · Windows · Linux · MIT</sub>
 - **[Photok](https://github.com/leonlatsch/Photok)** - Photo vault that stores your pictures encrypted on the device. <sub>Android · Apache-2.0 · [F-Droid](https://f-droid.org/packages/dev.leonlatsch.photok/)</sub>
 - **[Shufflecake](https://shufflecake.net/)** - Hidden encrypted volumes for Linux with plausible deniability, so nobody can prove the hidden data exists. <sub>Linux</sub>
 - **[Stegcloak](https://stegcloak.surge.sh/)** - Hides password-protected secrets inside ordinary text using invisible characters. `⚠️ website trackers` `💀 inactive`

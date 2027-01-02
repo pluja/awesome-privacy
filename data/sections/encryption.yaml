@@ -25,6 +25,16 @@ recommend:
       package_id: org.cryptomator.lite
       added: 2020-12-07
       fdroid: true
+    - name: Dunyan
+      url: https://github.com/Zq1641/dunyan
+      repo: https://github.com/Zq1641/dunyan
+      description: Offline steganographic encryption desktop app that disguises short messages as classical Chinese prose using X25519, Scrypt, and ChaCha20-Poly1305.
+      platforms:
+        - linux
+        - macos
+        - windows
+      tags:
+        - offline
     - name: Photok
       url: https://github.com/leonlatsch/Photok
       repo: https://github.com/leonlatsch/Photok
